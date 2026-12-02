@@ -4,6 +4,7 @@ import { JourneySection } from './components/JourneySection';
 import { PathSection } from './components/PathSection';
 import { PrinciplesSection } from './components/PrinciplesSection';
 import { NextChapterSection } from './components/NextChapterSection';
+import { ConnectSection } from './components/ConnectSection';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 
@@ -29,7 +30,10 @@ export function App() {
         {/* Section 6: The Next Chapter */}
         <NextChapterSection />
 
-        {/* Section 7: Contact & Engagement */}
+        {/* Section 7: Let's Connect */}
+        <ConnectSection />
+
+        {/* Section 8: Booking & Enquiry */}
         <Contact />
       </main>
 
